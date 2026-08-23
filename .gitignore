@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+
+# Local environment files and secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Vite and tool caches
+.vite/
+.cache/
+*.tsbuildinfo
+
+# Test and coverage output
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor settings
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local deployment tooling
+.netlify/
+.vercel/
+.wrangler/

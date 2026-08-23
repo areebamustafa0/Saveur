@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Saveur — Recipes worth cooking</title>
+    <meta
+      name="description"
+      content="A small recipe publication for people who cook. Tested methods, honest timings and food worth sitting down for."
+    />
+    <meta name="theme-color" content="#FAF7F0" />
+    <meta name="color-scheme" content="light" />
+
+    <meta property="og:site_name" content="Saveur" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Saveur — Recipes worth cooking" />
+    <meta
+      property="og:description"
+      content="A small recipe publication for people who cook. Tested methods, honest timings and food worth sitting down for."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Installability: a real, same-origin manifest. Browsers reject Blob URLs here. -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
+    <link rel="mask-icon" href="./icon-mono.svg" color="#C6A15B" />
+
+    <!-- iOS still ignores parts of the manifest -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Saveur" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.pexels.com" />
+    <link rel="dns-prefetch" href="https://www.themealdb.com" />
+  </head>
+  <body>
+    <script>
+      // Resolve the theme before first paint so there is no flash.
+      // Stored preference wins; otherwise follow the system.
+      (function () {
+        try {
+          var pref = localStorage.getItem("saveur-theme");
+          var dark =
+            pref === "dark" ||
+            (pref !== "light" &&
+              window.matchMedia("(prefers-color-scheme: dark)").matches);
+          if (dark) document.documentElement.classList.add("dark");
+        } catch (e) {}
+      })();
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

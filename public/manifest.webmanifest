@@ -1,0 +1,46 @@
+{
+  "name": "Saveur — Recipes worth cooking",
+  "short_name": "Saveur",
+  "description": "Tested, flavourful recipes organised around what you're craving, what's in the fridge, and how much time you have.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#FAF7F0",
+  "background_color": "#FAF7F0",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["food", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-mono.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "monochrome"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Search recipes",
+      "short_name": "Search",
+      "url": "./?action=search"
+    },
+    {
+      "name": "Saved recipes",
+      "short_name": "Saved",
+      "url": "./?tab=saved"
+    }
+  ]
+}
